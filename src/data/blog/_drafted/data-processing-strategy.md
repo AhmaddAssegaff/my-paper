@@ -6,7 +6,7 @@ slug: data-processing-strategy-batching-chunking-and-streaming
 description: "Understand modern data processing strategies: Batching, Chunking, and Streaming, along with their use cases, code implementations, and performance trade-offs."
 featured: false
 draft: true
-ogImage: ../../../assets/images/data-processing-strategies.jpeg
+# ogImage: ../../../assets/images/data-processing-strategies.jpeg
 tags:
   - Fundamentals
   - Data Engineering
